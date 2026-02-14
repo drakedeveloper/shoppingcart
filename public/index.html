@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Persistent Shopping Cart</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🛒 Persistent Shopping Cart</h1>
+      <p class="subtitle">Your cart is saved automatically - close your browser and come back anytime!</p>
+    </header>
+
+    <div class="main-content">
+      <!-- Product Catalog -->
+      <section class="products-section">
+        <h2>Available Products</h2>
+        <div class="products-grid" id="productsGrid">
+          <!-- Products will be rendered here -->
+        </div>
+      </section>
+
+      <!-- Shopping Cart -->
+      <section class="cart-section">
+        <div class="cart-header">
+          <h2>Your Cart</h2>
+          <button id="clearCartBtn" class="btn-secondary">Clear Cart</button>
+        </div>
+        
+        <div id="cartItems" class="cart-items">
+          <!-- Cart items will be rendered here -->
+        </div>
+
+        <div class="cart-summary">
+          <div class="summary-row">
+            <span>Total Items:</span>
+            <span id="totalItems">0</span>
+          </div>
+          <div class="summary-row total">
+            <span>Total Price:</span>
+            <span id="totalPrice">$0.00</span>
+          </div>
+          <button id="checkoutBtn" class="btn-primary btn-large">Proceed to Checkout</button>
+        </div>
+
+        <div class="cart-info">
+          <div class="info-badge">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+              <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z"/>
+              <path d="m8.93 6.588-2.29.287-.082.38.45.083c.294.07.352.176.288.469l-.738 3.468c-.194.897.105 1.319.808 1.319.545 0 1.178-.252 1.465-.598l.088-.416c-.2.176-.492.246-.686.246-.275 0-.375-.193-.304-.533L8.93 6.588zM9 4.5a1 1 0 1 1-2 0 1 1 0 0 1 2 0z"/>
+            </svg>
+            <span>Cart persists across browser sessions and server restarts</span>
+          </div>
+          <div class="info-badge">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+              <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71V3.5z"/>
+              <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0z"/>
+            </svg>
+            <span>Items expire after 7 days of inactivity</span>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div id="notification" class="notification"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
